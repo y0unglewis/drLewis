@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cẩm Nang Phục Hồi Sức Khỏe</title>
+    <style>
+        :root {
+            --primary: #4A90E2;
+            --primary-light: #e6f0fa;
+            --accent: #50E3C2;
+            --bg: #F4F7F6;
+            --text: #333333;
+            --text-light: #666666;
+            --card-bg: #FFFFFF;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        header {
+            text-align: center;
+            padding: 40px 20px;
+            background: linear-gradient(135deg, var(--primary), #63a4ff);
+            color: white;
+            border-radius: 16px;
+            margin-bottom: 40px;
+            box-shadow: 0 10px 20px rgba(74, 144, 226, 0.2);
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: var(--card-bg);
+            padding: 30px;
+            border-radius: 16px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.04);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: var(--primary);
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 24px rgba(0,0,0,0.1);
+        }
+
+        .card h3 {
+            color: var(--primary);
+            font-size: 1.3rem;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .icon {
+            font-size: 1.5rem;
+            background: var(--primary-light);
+            width: 40px;
+            height: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+        }
+
+        .card p {
+            color: var(--text-light);
+            font-size: 0.95rem;
+        }
+
+        .disclaimer {
+            margin-top: 40px;
+            padding: 20px;
+            background-color: #fff3f3;
+            border-left: 5px solid #ff4d4d;
+            border-radius: 8px;
+            color: #d63031;
+            font-weight: 500;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 50px;
+            padding-bottom: 20px;
+            color: var(--text-light);
+            font-size: 0.9rem;
+        }
+
+        /* Responsive */
+        @media (max-width: 600px) {
+            h1 { font-size: 2rem; }
+            .card { padding: 20px; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Bí Kíp Phục Hồi Sức Khỏe</h1>
+            <p class="subtitle">Những bước đơn giản giúp cơ thể bạn nhanh chóng lấy lại năng lượng.</p>
+        </header>
+
+        <div class="grid">
+            <!-- Thẻ 1 -->
+            <div class="card">
+                <h3><span class="icon">🛌</span> Nghỉ Ngơi Đầy Đủ</h3>
+                <p>Giấc ngủ là liều thuốc tự nhiên tốt nhất. Hãy cho phép cơ thể được nghỉ ngơi hoàn toàn, ngủ đủ 8-10 tiếng mỗi ngày và tránh làm việc quá sức khi đang bệnh.</p>
+            </div>
+
+            <!-- Thẻ 2 -->
+            <div class="card">
+                <h3><span class="icon">💧</span> Uống Nhiều Nước</h3>
+                <p>Bổ sung đủ nước lọc, nước trái cây, hoặc nước điện giải. Nước giúp đào thải độc tố, làm loãng đờm và hạ sốt hiệu quả.</p>
+            </div>
+
+            <!-- Thẻ 3 -->
+            <div class="card">
+                <h3><span class="icon">🥣</span> Dinh Dưỡng Dễ Tiêu</h3>
+                <p>Ăn các món lỏng, ấm như cháo, súp. Bổ sung nhiều vitamin C từ cam, chanh và rau xanh để tăng cường sức đề kháng.</p>
+            </div>
+
+            <!-- Thẻ 4 -->
+            <div class="card">
+                <h3><span class="icon">🌡️</span> Theo Dõi Triệu Chứng</h3>
+                <p>Thường xuyên đo nhiệt độ cơ thể. Nếu có dấu hiệu sốt cao không hạ, khó thở hoặc các triệu chứng bất thường, cần đến gặp bác sĩ ngay.</p>
+            </div>
+
+            <!-- Thẻ 5 -->
+            <div class="card">
+                <h3><span class="icon">🧼</span> Vệ Sinh Cá Nhân</h3>
+                <p>Rửa tay thường xuyên bằng xà phòng, súc miệng bằng nước muối sinh lý để loại bỏ vi khuẩn và giữ không gian sống luôn thoáng mát.</p>
+            </div>
+
+            <!-- Thẻ 6 -->
+            <div class="card">
+                <h3><span class="icon">😊</span> Giữ Tinh Thần Lạc Quan</h3>
+                <p>Stress làm suy giảm hệ miễn dịch. Hãy nghe một bản nhạc nhẹ nhàng, xem một bộ phim vui vẻ và tin tưởng rằng bạn sẽ sớm khỏe lại.</p>
+            </div>
+        </div>
+
+        <div class="disclaimer">
+            <strong>⚠️ Lưu ý y tế:</strong> Trang web này chỉ cung cấp thông tin tham khảo cơ bản. Đây không phải là lời khuyên y khoa thay thế cho chỉ định của bác sĩ. Hãy luôn tham khảo ý kiến chuyên gia y tế khi bạn có vấn đề về sức khỏe.
+        </div>
+
+        <footer>
+            <p>❤️ Chúc bạn mau chóng khỏe mạnh và tràn đầy năng lượng! ❤️</p>
+        </footer>
+    </div>
+
+</body>
+</html>
